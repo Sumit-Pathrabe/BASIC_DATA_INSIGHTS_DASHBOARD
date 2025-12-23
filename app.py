@@ -75,4 +75,4 @@ else:
 
 # Footer
 st.markdown("---")
-st.markdown("Built with ❤️ for data science projects | Perfect for financial analysis & ML demos")
+st.markdown("Built with ❤️ for data science projects | Perfect for financial analysis & ML demos.ML modelwouldbe integrated soon")
