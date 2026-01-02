@@ -1,0 +1,1 @@
+🚀 BASIC_DATA_INSIGHTS_DASHBOARD - Streamlit-powered CSV analyzer for instant data science insights! Upload files for auto-charts, stats, correlations & heatmaps. Perfect for financial analysis, ML projects & portfolio demos. Built with Pandas, Plotly. Quick setup: pip install -r requirements.txt && streamlit run app.py
